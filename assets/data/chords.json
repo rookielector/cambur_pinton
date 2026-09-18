@@ -326,9 +326,9 @@
   },
   {
     "id": "c_sharp_major",
-    "name_es": "Do sostenido / Reb mayor",
+    "name_es": "Do sostenido / Re bemol mayor",
     "notation": "C# / Db",
-    "display_title": "C# / Db, Do sostenido / Reb mayor",
+    "display_title": "C# / Db, Do sostenido / Re bemol mayor",
     "frets": [
       4,
       3,
@@ -339,9 +339,9 @@
   },
   {
     "id": "c_sharp_minor",
-    "name_es": "Do sostenido menor / Reb bemol menor",
+    "name_es": "Do sostenido menor / Re bemol menor",
     "notation": "C#m / Dbm",
-    "display_title": "C#m / Dbm, Do sostenido menor / Reb bemol menor",
+    "display_title": "C#m / Dbm, Do sostenido menor / Re bemol menor",
     "frets": [
       4,
       2,
@@ -352,9 +352,9 @@
   },
   {
     "id": "c_sharp_aug",
-    "name_es": "Do sostenido aumentado / Reb aumentado",
+    "name_es": "Do sostenido aumentado / Re bemol aumentado",
     "notation": "C#+ / Db+",
-    "display_title": "C#+ / Db+, Do sostenido aumentado / Reb aumentado",
+    "display_title": "C#+ / Db+, Do sostenido aumentado / Re bemol aumentado",
     "frets": [
       4,
       3,
@@ -365,9 +365,9 @@
   },
   {
     "id": "c_sharp_dim",
-    "name_es": "Do sostenido disminuido / Reb disminuido",
+    "name_es": "Do sostenido disminuido / Re bemol disminuido",
     "notation": "C#º / Dbº",
-    "display_title": "C#º / Dbº, Do sostenido disminuido / Reb disminuido",
+    "display_title": "C#º / Dbº, Do sostenido disminuido / Re bemol disminuido",
     "frets": [
       1,
       2,
@@ -378,9 +378,9 @@
   },
   {
     "id": "c_sharp_dom7",
-    "name_es": "Do sostenido septima / Reb séptima dominante",
+    "name_es": "Do sostenido septima / Re bemol séptima dominante",
     "notation": "C#7 / Db7",
-    "display_title": "C#7 / Db7, Do sostenido septima / Reb séptima dominante",
+    "display_title": "C#7 / Db7, Do sostenido septima / Re bemol séptima dominante",
     "frets": [
       4,
       3,
@@ -391,9 +391,9 @@
   },
   {
     "id": "c_sharp_m7",
-    "name_es": "Do sostenido menor séptima/ Reb menor séptima",
+    "name_es": "Do sostenido menor séptima/ Re bemol menor séptima",
     "notation": "C#m7 / Dbm7",
-    "display_title": "C#m7 / Dbm7, Do sostenido menor séptima / Reb menor séptima",
+    "display_title": "C#m7 / Dbm7, Do sostenido menor séptima / Re bemol menor séptima",
     "frets": [
       2,
       2,
@@ -404,9 +404,9 @@
   },
   {
     "id": "c_sharp_6",
-    "name_es": "Do sostenido sexta / Reb sexta",
+    "name_es": "Do sostenido sexta / Re bemol sexta",
     "notation": "C#6 / Db6",
-    "display_title": "C#6 / Db6, Do sostenido sexta / Reb sexta",
+    "display_title": "C#6 / Db6, Do sostenido sexta / Re bemol sexta",
     "frets": [
       1,
       3,
@@ -417,9 +417,9 @@
   },
   {
     "id": "c_sharp_m6",
-    "name_es": "Do sostenido / Reb menor sexta",
+    "name_es": "Do sostenido / Re bemol menor sexta",
     "notation": "C#m6 / Dbm6",
-    "display_title": "C#m6 / Dbm6, Do sostenido menor sexta / Reb menor sexta",
+    "display_title": "C#m6 / Dbm6, Do sostenido menor sexta / Re bemol menor sexta",
     "frets": [
       1,
       2,
@@ -430,9 +430,9 @@
   },
   {
     "id": "c_sharp_maj7",
-    "name_es": "Do sostenido con séptima mayor / Reb mayor con séptima mayor",
+    "name_es": "Do sostenido con séptima mayor / Re bemol con séptima mayor",
     "notation": "C#maj7 / Dbmaj7",
-    "display_title": "C#maj7 / Dbmaj7, Do sostenido con séptima mayor / Reb mayor con séptima mayor",
+    "display_title": "C#maj7 / Dbmaj7, Do sostenido con séptima mayor / Re bemol con séptima mayor",
     "frets": [
       3,
       3,
@@ -443,9 +443,9 @@
   },
   {
     "id": "c_sharp_m_maj7",
-    "name_es": "Do sostenido menor con séptima mayor / Reb menor con séptima mayor",
+    "name_es": "Do sostenido menor con séptima mayor / Re bemol menor con séptima mayor",
     "notation": "C#maj7 / Dbm(maj7)",
-    "display_title": "C#maj7 / Dbm(maj7), Do sostenido menor con séptima mayor / Reb menor con séptima mayor",
+    "display_title": "C#maj7 / Dbm(maj7), Do sostenido menor con séptima mayor / Re bemol menor con séptima mayor",
     "frets": [
       3,
       2,
@@ -456,9 +456,9 @@
   },
   {
     "id": "c_sharp_sus4",
-    "name_es": "Do sostenido con cuarta suspendida / Reb con cuarta suspendida",
+    "name_es": "Do sostenido con cuarta suspendida / Re bemol con cuarta suspendida",
     "notation": "C#(sus4) / Db(sus4)",
-    "display_title": "C#(sus4) / Db(sus4), Do sostenido con cuarta suspendida / Reb con cuarta suspendida",
+    "display_title": "C#(sus4) / Db(sus4), Do sostenido con cuarta suspendida / Re bemol con cuarta suspendida",
     "frets": [
       4,
       4,
@@ -469,9 +469,9 @@
   },
   {
     "id": "c_sharp_7sus4",
-    "name_es": "Do sostenido séptima con cuarta suspendida / Reb séptima con cuarta suspendida",
+    "name_es": "Do sostenido séptima con cuarta suspendida / Re bemol séptima con cuarta suspendida",
     "notation": "C#7(sus4) / Db7(sus4)",
-    "display_title": "C#7(sus4) / Db7(sus4), Do sostenido séptima con cuarta suspendida / Reb séptima con cuarta suspendida",
+    "display_title": "C#7(sus4) / Db7(sus4), Do sostenido séptima con cuarta suspendida / Re bemol séptima con cuarta suspendida",
     "frets": [
       2,
       4,
@@ -482,9 +482,9 @@
   },
   {
     "id": "c_sharp_7b5",
-    "name_es": "Do sostenido séptima con quinta bemol o disminuida / Reb séptima con quinta bemol o disminuida",
+    "name_es": "Do sostenido séptima con quinta bemol o disminuida / Re bemol séptima con quinta bemol o disminuida",
     "notation": "C#7(b5) / Db7(b5)",
-    "display_title": "C#7(b5) / Db7(b5), Do sostenido séptima con quinta bemol o disminuida / Reb séptima con quinta bemol o disminuida",
+    "display_title": "C#7(b5) / Db7(b5), Do sostenido séptima con quinta bemol o disminuida / Re bemol séptima con quinta bemol o disminuida",
     "frets": [
       2,
       3,
@@ -495,9 +495,9 @@
   },
   {
     "id": "c_sharp_m7b5",
-    "name_es": "Do sostenido menor séptima con quinta bemol o disminuida / Reb menor séptima con quinta bemol o disminuida",
+    "name_es": "Do sostenido menor séptima con quinta bemol o disminuida / Re bemol menor séptima con quinta bemol o disminuida",
     "notation": "C#m7(b5) / Dbm7(b5)",
-    "display_title": "C#m7(b5) / Dbm7(b5), Do sostenido menor séptima con quinta bemol o disminuida / Reb menor séptima con quinta bemol o disminuida",
+    "display_title": "C#m7(b5) / Dbm7(b5), Do sostenido menor séptima con quinta bemol o disminuida / Re bemol menor séptima con quinta bemol o disminuida",
     "frets": [
       2,
       2,
@@ -508,9 +508,9 @@
   },
   {
     "id": "c_sharp_7sharp5",
-    "name_es": "Do sostenido séptima con quinta aumentada / Reb séptima con quinta aumentada",
+    "name_es": "Do sostenido séptima con quinta aumentada / Re bemol séptima con quinta aumentada",
     "notation": "C#7(#5) / Db7(#5)",
-    "display_title": "C#7(#5) / Db7(#5), Do sostenido séptima con quinta aumentada / Reb séptima con quinta aumentada",
+    "display_title": "C#7(#5) / Db7(#5), Do sostenido séptima con quinta aumentada / Re bemol séptima con quinta aumentada",
     "frets": [
       2,
       3,
@@ -521,9 +521,9 @@
   },
   {
     "id": "c_sharp_add9",
-    "name_es": "Do sostenido mayor con novena agregada / Reb mayor con novena agregada",
+    "name_es": "Do sostenido mayor con novena agregada / Re bemol mayor con novena agregada",
     "notation": "C#(add9) / Db(add9)",
-    "display_title": "C#(add9) / Db(add9), Do sostenido mayor con novena agregada / Reb mayor con novena agregada",
+    "display_title": "C#(add9) / Db(add9), Do sostenido mayor con novena agregada / Re bemol mayor con novena agregada",
     "frets": [
       4,
       3,
@@ -534,9 +534,9 @@
   },
   {
     "id": "c_sharp_m_add9",
-    "name_es": "Do sostenido menor con novena agregada / Reb menor con novena agregada",
+    "name_es": "Do sostenido menor con novena agregada / Re bemol menor con novena agregada",
     "notation": "C#m(add9) / Dbm(add9)",
-    "display_title": "C#m(add9) / Dbm(add9), Do sostenido menor con novena agregada / Reb menor con novena agregada",
+    "display_title": "C#m(add9) / Dbm(add9), Do sostenido menor con novena agregada / Re bemol menor con novena agregada",
     "frets": [
       4,
       2,
@@ -547,9 +547,9 @@
   },
   {
     "id": "c_sharp_sus2",
-    "name_es": "Do sostenido con segunda suspendida / Reb con segunda suspendida",
+    "name_es": "Do sostenido con segunda suspendida / Re bemol con segunda suspendida",
     "notation": "C#(sus2) / Db(sus2)",
-    "display_title": "C#(sus2) / Db(sus2), Do sostenido con segunda suspendida / Reb con segunda suspendida",
+    "display_title": "C#(sus2) / Db(sus2), Do sostenido con segunda suspendida / Re bemol con segunda suspendida",
     "frets": [
       4,
       1,
@@ -560,9 +560,9 @@
   },
   {
     "id": "c_sharp_7sus2",
-    "name_es": "Do sostenido séptima con segunda suspendida / Reb séptima con segunda suspendida",
+    "name_es": "Do sostenido séptima con segunda suspendida / Re bemol séptima con segunda suspendida",
     "notation": "C#7(sus2) / Db7(sus2)",
-    "display_title": "C#7(sus2) / Db7(sus2), Do sostenido séptima con segunda suspendida / Reb séptima con segunda suspendida",
+    "display_title": "C#7(sus2) / Db7(sus2), Do sostenido séptima con segunda suspendida / Re bemol séptima con segunda suspendida",
     "frets": [
       2,
       1,
@@ -573,9 +573,9 @@
   },
   {
     "id": "c_sharp_9",
-    "name_es": "Do sostenido novena / Reb novena",
+    "name_es": "Do sostenido novena / Re bemol novena",
     "notation": "C#9 / Db9",
-    "display_title": "C#9 / Db9, Do sostenido novena / Reb novena",
+    "display_title": "C#9 / Db9, Do sostenido novena / Re bemol novena",
     "frets": [
       2,
       3,
@@ -586,9 +586,9 @@
   },
   {
     "id": "c_sharp_maj7_sus4",
-    "name_es": "Do sostenido mayor con séptima mayor y cuarta suspendida / Reb mayor con séptima mayor y cuarta suspendida",
+    "name_es": "Do sostenido mayor con séptima mayor y cuarta suspendida / Re bemol mayor con séptima mayor y cuarta suspendida",
     "notation": "C#maj7(sus4) / Dbmaj7(sus4)",
-    "display_title": "C#maj7(sus4) / Dbmaj7(sus4), Do sostenido mayor con séptima mayor y cuarta suspendida / Reb mayor con séptima mayor y cuarta suspendida",
+    "display_title": "C#maj7(sus4) / Dbmaj7(sus4), Do sostenido mayor con séptima mayor y cuarta suspendida / Re bemol mayor con séptima mayor y cuarta suspendida",
     "frets": [
       3,
       4,
@@ -599,9 +599,9 @@
   },
   {
     "id": "c_sharp_7b9",
-    "name_es": "Do sostenido séptima novena bemol / Reb séptima novena bemol",
+    "name_es": "Do sostenido séptima novena bemol / Re bemol  séptima novena bemol",
     "notation": "C#7(b9) / Db7(b9)",
-    "display_title": "C#7(b9) / Db7(b9), Do sostenido séptima novena bemol / Reb séptima novena bemol",
+    "display_title": "C#7(b9) / Db7(b9), Do sostenido séptima novena bemol / Re bemolséptima novena bemol",
     "frets": [
       2,
       3,
@@ -612,9 +612,9 @@
   },
   {
     "id": "c_sharp_maj7_sharp5",
-    "name_es": "Do sostenido mayor con séptima mayor y quinta aumentada / Reb mayor con séptima mayor y quinta aumentada",
+    "name_es": "Do sostenido mayor con séptima mayor y quinta aumentada / Re bemol mayor con séptima mayor y quinta aumentada",
     "notation": "C#maj7(#5) / Dbmaj7(#5)",
-    "display_title": "C#maj7(#5) / Dbmaj7(#5), Do sostenido mayor con séptima mayor y quinta aumentada / Reb mayor con séptima mayor y quinta aumentada",
+    "display_title": "C#maj7(#5) / Dbmaj7(#5), Do sostenido mayor con séptima mayor y quinta aumentada / Re bemol mayor con séptima mayor y quinta aumentada",
     "frets": [
       3,
       3,
@@ -625,9 +625,9 @@
   },
   {
     "id": "c_sharp_maj7_add9",
-    "name_es": "Do sostenido mayor con séptima mayor y novena agregada / Reb mayor con séptima mayor y novena agregada",
+    "name_es": "Do sostenido mayor con séptima mayor y novena agregada / Re bemol mayor con séptima mayor y novena agregada",
     "notation": "C#maj7(add9) / Dbmaj7(add9)",
-    "display_title": "C#maj7(add9) / Dbmaj7(add9), Do sostenido mayor con séptima mayor y novena agregada / Reb mayor con séptima mayor y novena agregada",
+    "display_title": "C#maj7(add9) / Dbmaj7(add9), Do sostenido mayor con séptima mayor y novena agregada / Re bemol mayor con séptima mayor y novena agregada",
     "frets": [
       3,
       3,
@@ -638,9 +638,9 @@
   },
   {
     "id": "c_sharp_m7_add9",
-    "name_es": "Do sostenido menor séptima con novena agregada / Reb menor séptima con novena agregada",
+    "name_es": "Do sostenido menor séptima con novena agregada / Re bemol menor séptima con novena agregada",
     "notation": "C#m7(add9) / Dbm7(add9)",
-    "display_title": "C#m7(add9) / Dbm7(add9), Do sostenido menor séptima con novena agregada / Reb menor séptima con novena agregada",
+    "display_title": "C#m7(add9) / Dbm7(add9), Do sostenido menor séptima con novena agregada / Re bemol menor séptima con novena agregada",
     "frets": [
       2,
       2,
@@ -989,9 +989,9 @@
   },
   {
     "id": "d_sharp_major",
-    "name_es": "Re sostenido / Mib mayor",
+    "name_es": "Re sostenido / Mi bemol mayor",
     "notation": "D# / Eb",
-    "display_title": "D# / Eb, Re sostenido / Mib mayor",
+    "display_title": "D# / Eb, Re sostenido / Mi bemol mayor",
     "frets": [
       1,
       1,
@@ -1002,9 +1002,9 @@
   },
   {
     "id": "d_sharp_minor",
-    "name_es": "Re sostenido menor / Mib menor",
+    "name_es": "Re sostenido menor / Mi bemol menor",
     "notation": "D#m / Ebm",
-    "display_title": "D#m / Ebm, Re sostenido menor / Mib menor",
+    "display_title": "D#m / Ebm, Re sostenido menor / Mi bemol menor",
     "frets": [
       6,
       4,
@@ -1015,9 +1015,9 @@
   },
   {
     "id": "d_sharp_aug",
-    "name_es": "Re sostenido aumentado / Mib aumentado",
+    "name_es": "Re sostenido aumentado / Mi bemol aumentado",
     "notation": "D#+ / Eb+",
-    "display_title": "D#+ / Eb+, Re sostenido aumentado / Mib aumentado",
+    "display_title": "D#+ / Eb+, Re sostenido aumentado / Mi bemol aumentado",
     "frets": [
       2,
       1,
@@ -1028,9 +1028,9 @@
   },
   {
     "id": "d_sharp_dim",
-    "name_es": "Re sostenido disminuido / Mib disminuido",
+    "name_es": "Re sostenido disminuido / Mi bemol disminuido",
     "notation": "D#º / Ebº",
-    "display_title": "D#º / Ebº, Re sostenido disminuido / Mib disminuido",
+    "display_title": "D#º / Ebº, Re sostenido disminuido / Mi bemol disminuido",
     "frets": [
       0,
       1,
@@ -1041,9 +1041,9 @@
   },
   {
     "id": "d_sharp_dom7",
-    "name_es": "Re sostenido séptima / Mib séptima dominante",
+    "name_es": "Re sostenido séptima / Mi bemol séptima dominante",
     "notation": "D#7 / Eb7",
-    "display_title": "D#7 / Eb7, Re sostenido séptima / Mib séptima dominante",
+    "display_title": "D#7 / Eb7, Re sostenido séptima / Mi bemol séptima dominante",
     "frets": [
       1,
       1,
@@ -1054,9 +1054,9 @@
   },
   {
     "id": "d_sharp_m7",
-    "name_es": "Re sostenido menor séptima / Mib menor séptima",
+    "name_es": "Re sostenido menor séptima / Mi bemol menor séptima",
     "notation": "D#m7 / Ebm7",
-    "display_title": "D#m7 / Ebm7, Re sostenido menor séptima / Mib menor séptima",
+    "display_title": "D#m7 / Ebm7, Re sostenido menor séptima / Mi bemol menor séptima",
     "frets": [
       1,
       1,
@@ -1067,9 +1067,9 @@
   },
   {
     "id": "d_sharp_6",
-    "name_es": "Re sostenido sexta / Mib sexta",
+    "name_es": "Re sostenido sexta / Mi bemol sexta",
     "notation": "D#6 / Eb6",
-    "display_title": "D#6 / Eb6, Re sostenido sexta / Mib sexta",
+    "display_title": "D#6 / Eb6, Re sostenido sexta / Mi bemol sexta",
     "frets": [
       1,
       1,
@@ -1080,9 +1080,9 @@
   },
   {
     "id": "d_sharp_m6",
-    "name_es": "Re sostenido menor sexta / Mib menor sexta",
+    "name_es": "Re sostenido menor sexta / Mi bemol menor sexta",
     "notation": "D#m6 / Ebm6",
-    "display_title": "D#m6 / Ebm6, Re sostenido menor sexta / Mib menor sexta",
+    "display_title": "D#m6 / Ebm6, Re sostenido menor sexta / Mi bemol menor sexta",
     "frets": [
       1,
       1,
@@ -1093,9 +1093,9 @@
   },
   {
     "id": "d_sharp_maj7",
-    "name_es": "Re sostenido mayor con séptima mayor / Mib mayor con séptima mayor",
+    "name_es": "Re sostenido mayor con séptima mayor / Mi bemol mayor con séptima mayor",
     "notation": "D#maj7 / Ebmaj7",
-    "display_title": "D#maj7 / Ebmaj7, Re sostenido mayor con séptima mayor / Mib mayor con séptima mayor",
+    "display_title": "D#maj7 / Ebmaj7, Re sostenido mayor con séptima mayor / Mi bemol mayor con séptima mayor",
     "frets": [
       1,
       1,
@@ -1106,9 +1106,9 @@
   },
   {
     "id": "d_sharp_m_maj7",
-    "name_es": "Re sostenido menor con séptima mayor / Mib menor con séptima mayor",
+    "name_es": "Re sostenido menor con séptima mayor / Mi bemol menor con séptima mayor",
     "notation": "D#m(maj7) / Ebm(maj7)",
-    "display_title": "D#m(maj7) / Ebm(maj7), Re sostenido menor con séptima mayor / Mib menor con séptima mayor",
+    "display_title": "D#m(maj7) / Ebm(maj7), Re sostenido menor con séptima mayor / Mi bemol menor con séptima mayor",
     "frets": [
       1,
       1,
@@ -1119,9 +1119,9 @@
   },
   {
     "id": "d_sharp_sus4",
-    "name_es": "Re sostenido con cuarta suspendida / Mib con cuarta suspendida",
+    "name_es": "Re sostenido con cuarta suspendida / Mi bemol con cuarta suspendida",
     "notation": "D#(sus4) / Eb(sus4)",
-    "display_title": "D#(sus4) / Eb(sus4), Re sostenido con cuarta suspendida / Mib con cuarta suspendida",
+    "display_title": "D#(sus4) / Eb(sus4), Re sostenido con cuarta suspendida / Mi bemol con cuarta suspendida",
     "frets": [
       1,
       1,
@@ -1132,9 +1132,9 @@
   },
   {
     "id": "d_sharp_7sus4",
-    "name_es": "Re sostenido séptima con cuarta suspendida / Mib séptima con cuarta suspendida",
+    "name_es": "Re sostenido séptima con cuarta suspendida / Mi bemol séptima con cuarta suspendida",
     "notation": "D#7(sus4) / Eb7(sus4)",
-    "display_title": "D#7(sus4) / Eb7(sus4), Re sostenido séptima con cuarta suspendida / Mib séptima con cuarta suspendida",
+    "display_title": "D#7(sus4) / Eb7(sus4), Re sostenido séptima con cuarta suspendida / Mi bemol séptima con cuarta suspendida",
     "frets": [
       1,
       1,
@@ -1145,9 +1145,9 @@
   },
   {
     "id": "d_sharp_7b5",
-    "name_es": "Re sostenido séptima con quinta bemol o disminuida / Mib séptima con quinta bemol o disminuida",
+    "name_es": "Re sostenido séptima con quinta bemol o disminuida / Mi bemol séptima con quinta bemol o disminuida",
     "notation": "D#7(b5) / Eb7(b5)",
-    "display_title": "D#7(b5) / Eb7(b5), Re sostenido séptima con quinta bemol o disminuida / Mib séptima con quinta bemol o disminuida",
+    "display_title": "D#7(b5) / Eb7(b5), Re sostenido séptima con quinta bemol o disminuida / Mi bemol séptima con quinta bemol o disminuida",
     "frets": [
       0,
       1,
@@ -1158,9 +1158,9 @@
   },
   {
     "id": "d_sharp_m7b5",
-    "name_es": "Re sostenido menor séptima con quinta bemol o disminuida / Mib menor séptima con quinta bemol o disminuida",
+    "name_es": "Re sostenido menor séptima con quinta bemol o disminuida / Mi bemol menor séptima con quinta bemol o disminuida",
     "notation": "D#m7(b5) / Ebm7(b5)",
-    "display_title": "D#m7(b5) / Ebm7(b5), Re sostenido menor séptima con quinta bemol o disminuida / Mib menor séptima con quinta bemol o disminuida",
+    "display_title": "D#m7(b5) / Ebm7(b5), Re sostenido menor séptima con quinta bemol o disminuida / Mi bemol menor séptima con quinta bemol o disminuida",
     "frets": [
       0,
       1,
@@ -1171,9 +1171,9 @@
   },
   {
     "id": "d_sharp_7sharp5",
-    "name_es": "Re sostenido séptima con quinta aumentada / Mib séptima con quinta aumentada",
+    "name_es": "Re sostenido séptima con quinta aumentada / Mi bemol séptima con quinta aumentada",
     "notation": "D#7(#5) / Eb7(#5)",
-    "display_title": "D#7(#5) / Eb7(#5), Re sostenido séptima con quinta aumentada / Mib séptima con quinta aumentada",
+    "display_title": "D#7(#5) / Eb7(#5), Re sostenido séptima con quinta aumentada / Mi bemol séptima con quinta aumentada",
     "frets": [
       2,
       1,
@@ -1184,9 +1184,9 @@
   },
   {
     "id": "d_sharp_add9",
-    "name_es": "Re sostenido mayor con novena agregada / Mib mayor con novena agregada",
+    "name_es": "Re sostenido mayor con novena agregada / Mi bemol mayor con novena agregada",
     "notation": "D#(add9) / Eb(add9)",
-    "display_title": "D#(add9) / Eb(add9), Re sostenido mayor con novena agregada / Mib mayor con novena agregada",
+    "display_title": "D#(add9) / Eb(add9), Re sostenido mayor con novena agregada / Mi bemol mayor con novena agregada",
     "frets": [
       1,
       3,
@@ -1197,9 +1197,9 @@
   },
   {
     "id": "d_sharp_m_add9",
-    "name_es": "Re sostenido menor con novena agregada / Mib menor con novena agregada",
+    "name_es": "Re sostenido menor con novena agregada / Mi bemol menor con novena agregada",
     "notation": "D#m(add9) / Ebm(add9)",
-    "display_title": "D#m(add9) / Ebm(add9), Re sostenido menor con novena agregada / Mib menor con novena agregada",
+    "display_title": "D#m(add9) / Ebm(add9), Re sostenido menor con novena agregada / Mi bemol menor con novena agregada",
     "frets": [
       6,
       4,
@@ -1210,9 +1210,9 @@
   },
   {
     "id": "d_sharp_sus2",
-    "name_es": "Re sostenido con segunda suspendida / Mib con segunda suspendida",
+    "name_es": "Re sostenido con segunda suspendida / Mi bemol con segunda suspendida",
     "notation": "D#(sus2) / Eb(sus2)",
-    "display_title": "D#(sus2) / Eb(sus2), Re sostenido con segunda suspendida / Mib con segunda suspendida",
+    "display_title": "D#(sus2) / Eb(sus2), Re sostenido con segunda suspendida / Mi bemol con segunda suspendida",
     "frets": [
       1,
       3,
@@ -1223,9 +1223,9 @@
   },
   {
     "id": "d_sharp_7sus2",
-    "name_es": "Re sostenido séptima con segunda suspendida / Mib séptima con segunda suspendida",
+    "name_es": "Re sostenido séptima con segunda suspendida / Mi bemol séptima con segunda suspendida",
     "notation": "D#7(sus2) / Eb7(sus2)",
-    "display_title": "D#7(sus2) / Eb7(sus2), Re sostenido séptima con segunda suspendida / Mib séptima con segunda suspendida",
+    "display_title": "D#7(sus2) / Eb7(sus2), Re sostenido séptima con segunda suspendida / Mi bemol séptima con segunda suspendida",
     "frets": [
       4,
       3,
@@ -1236,9 +1236,9 @@
   },
   {
     "id": "d_sharp_9",
-    "name_es": "Re sostenido novena / Mib novena",
+    "name_es": "Re sostenido novena / Mi bemol novena",
     "notation": "D#(9) / Eb(9)",
-    "display_title": "D#(9) / Eb(9), Re sostenido novena / Mib novena",
+    "display_title": "D#(9) / Eb(9), Re sostenido novena / Mi bemol novena",
     "frets": [
       1,
       3,
@@ -1249,9 +1249,9 @@
   },
   {
     "id": "d_sharp_maj7_sus4",
-    "name_es": "Re sostenido ayor con séptima mayor y cuarta suspendida / Mib mayor con séptima mayor y cuarta suspendida",
+    "name_es": "Re sostenido mayor con séptima mayor y cuarta suspendida / Mi bemol mayor con séptima mayor y cuarta suspendida",
     "notation": "D#maj7(sus4) / Ebmaj7(sus4)",
-    "display_title": "D#maj7(sus4) / Ebmaj7(sus4), Re sostenido mayor con séptima mayor y cuarta suspendida / Mib mayor con séptima mayor y cuarta suspendida",
+    "display_title": "D#maj7(sus4) / Ebmaj7(sus4), Re sostenido mayor con séptima mayor y cuarta suspendida / Mi bemol mayor con séptima mayor y cuarta suspendida",
     "frets": [
       1,
       1,
@@ -1262,9 +1262,9 @@
   },
   {
     "id": "d_sharp_7b9",
-    "name_es": "Re sostenido séptima novena bemol / Mib séptima novena bemol",
+    "name_es": "Re sostenido séptima novena bemol / Mi bemol séptima novena bemol",
     "notation": "D#7(b9) / Eb7(b9)",
-    "display_title": "D#7(b9) / Eb7(b9), Re sostenido séptima novena bemol / Mib séptima novena bemol",
+    "display_title": "D#7(b9) / Eb7(b9), Re sostenido séptima novena bemol / Mi bemol séptima novena bemol",
     "frets": [
       1,
       2,
@@ -1275,9 +1275,9 @@
   },
   {
     "id": "d_sharp_maj7_sharp5",
-    "name_es": "Re sostenido mayor con séptima mayor y quinta aumentada / Mib mayor con séptima mayor y quinta aumentada",
+    "name_es": "Re sostenido mayor con séptima mayor y quinta aumentada / Mi bemol mayor con séptima mayor y quinta aumentada",
     "notation": "D#maj7(#5) / Ebmaj7(#5)",
-    "display_title": "D#maj7(#5) / Ebmaj7(#5), Re sostenido mayor con séptima mayor y quinta aumentada / Mib mayor con séptima mayor y quinta aumentada",
+    "display_title": "D#maj7(#5) / Ebmaj7(#5), Re sostenido mayor con séptima mayor y quinta aumentada / Mi bemol mayor con séptima mayor y quinta aumentada",
     "frets": [
       2,
       1,
@@ -1288,9 +1288,9 @@
   },
   {
     "id": "d_sharp_maj7_add9",
-    "name_es": "Re sostenido mayor con séptima mayor y novena agregada / Mib mayor con séptima mayor y novena agregada",
+    "name_es": "Re sostenido mayor con séptima mayor y novena agregada / Mi bemol mayor con séptima mayor y novena agregada",
     "notation": "D#maj7(add9) / Ebmaj7(add9)",
-    "display_title": "D#maj7(add9) / Ebmaj7(add9), Re sostenido mayor con séptima mayor y novena agregada / Mib mayor con séptima mayor y novena agregada",
+    "display_title": "D#maj7(add9) / Ebmaj7(add9), Re sostenido mayor con séptima mayor y novena agregada / Mi bemol mayor con séptima mayor y novena agregada",
     "frets": [
       1,
       3,
@@ -1301,9 +1301,9 @@
   },
   {
     "id": "d_sharp_m7_add9",
-    "name_es": "Re sostenido menor séptima con novena agregada / Mib menor séptima con novena agregada",
+    "name_es": "Re sostenido menor séptima con novena agregada / Mi bemol menor séptima con novena agregada",
     "notation": "D#m7(add9) / Ebm7(add9)",
-    "display_title": "D#m7(add9) / Ebm7(add9), Re sostenido menor séptima con novena agregada / Mib menor séptima con novena agregada",
+    "display_title": "D#m7(add9) / Ebm7(add9), Re sostenido menor séptima con novena agregada / Mi bemol menor séptima con novena agregada",
     "frets": [
       1,
       3,
@@ -1990,9 +1990,9 @@
   },
   {
     "id": "f_sharp_major",
-    "name_es": "Fa sostenido mayor / Solb mayor",
+    "name_es": "Fa sostenido mayor / Sol bemol mayor",
     "notation": "F# / Gb",
-    "display_title": "F# / Gb, Fa sostenido mayor / Solb mayor",
+    "display_title": "F# / Gb, Fa sostenido mayor / Sol bemol mayor",
     "frets": [
       4,
       4,
@@ -2003,9 +2003,9 @@
   },
   {
     "id": "f_sharp_minor",
-    "name_es": "Fa sostenido menor / Solb menor",
+    "name_es": "Fa sostenido menor / Sol bemol menor",
     "notation": "F#m / Gbm",
-    "display_title": "F#m / Gbm, Fa sostenido menor / Solb menor",
+    "display_title": "F#m / Gbm, Fa sostenido menor / Sol bemol menor",
     "frets": [
       0,
       4,
@@ -2016,9 +2016,9 @@
   },
   {
     "id": "f_sharp_aug",
-    "name_es": "Fa sostenido aumentado / Solb aumentado",
+    "name_es": "Fa sostenido aumentado / Sol bemol aumentado",
     "notation": "F#+ / Gb+",
-    "display_title": "F#+ / Gb+, Fa sostenido aumentado / Solb aumentado",
+    "display_title": "F#+ / Gb+, Fa sostenido aumentado / Sol bemol aumentado",
     "frets": [
       1,
       0,
@@ -2029,9 +2029,9 @@
   },
   {
     "id": "f_sharp_dim",
-    "name_es": "Fa sostenido disminuido / Solb disminuido",
+    "name_es": "Fa sostenido disminuido / Sol bemol disminuido",
     "notation": "F#º / Gbº",
-    "display_title": "F#º / Gbº, Fa sostenido disminuido / Solb disminuido",
+    "display_title": "F#º / Gbº, Fa sostenido disminuido / Sol bemol disminuido",
     "frets": [
       0,
       1,
@@ -2042,9 +2042,9 @@
   },
   {
     "id": "f_sharp_dom7",
-    "name_es": "Fa sostenido séptima dominante / Solb séptima dominante",
+    "name_es": "Fa sostenido séptima dominante / Sol bemol séptima dominante",
     "notation": "F#7 / Gb7",
-    "display_title": "F#7 / Gb7, Fa sostenido séptima dominante / Solb séptima dominante",
+    "display_title": "F#7 / Gb7, Fa sostenido séptima dominante / Sol bemol séptima dominante",
     "frets": [
       1,
       2,
@@ -2055,9 +2055,9 @@
   },
   {
     "id": "f_sharp_m7",
-    "name_es": "Fa sostenido menor séptima / Solb menor séptima",
+    "name_es": "Fa sostenido menor séptima / Sol bemol menor séptima",
     "notation": "F#m7 / Gbm7",
-    "display_title": "F#m7 / Gbm7, Fa sostenido menor séptima / Solb menor séptima",
+    "display_title": "F#m7 / Gbm7, Fa sostenido menor séptima / Sol bemol menor séptima",
     "frets": [
       0,
       2,
@@ -2068,9 +2068,9 @@
   },
   {
     "id": "f_sharp_6",
-    "name_es": "Fa sostenido sexta / Solb sexta",
+    "name_es": "Fa sostenido sexta / Sol bemol sexta",
     "notation": "F#6 / Gb6",
-    "display_title": "F#6 / Gb6, Fa sostenido sexta / Solb sexta",
+    "display_title": "F#6 / Gb6, Fa sostenido sexta / Sol bemol sexta",
     "frets": [
       1,
       1,
@@ -2081,9 +2081,9 @@
   },
   {
     "id": "f_sharp_m6",
-    "name_es": "Fa sostenido menor sexta / Solb menor sexta",
+    "name_es": "Fa sostenido menor sexta / Sol bemol menor sexta",
     "notation": "F#m6 / Gbm6",
-    "display_title": "F#m6 / Gbm6, Fa sostenido menor sexta / Solb menor sexta",
+    "display_title": "F#m6 / Gbm6, Fa sostenido menor sexta / Sol bemol menor sexta",
     "frets": [
       0,
       1,
@@ -2094,9 +2094,9 @@
   },
   {
     "id": "f_sharp_maj7",
-    "name_es": "Fa sostenido mayor con séptima mayor / Solb mayor con séptima mayor",
+    "name_es": "Fa sostenido mayor con séptima mayor / Sol bemol mayor con séptima mayor",
     "notation": "F#maj7 / Gbmaj7",
-    "display_title": "F#maj7 / Gbmaj7, Fa sostenido mayor con séptima mayor / Solb mayor con séptima mayor",
+    "display_title": "F#maj7 / Gbmaj7, Fa sostenido mayor con séptima mayor / Sol bemol mayor con séptima mayor",
     "frets": [
       1,
       3,
@@ -2107,9 +2107,9 @@
   },
   {
     "id": "f_sharp_m_maj7",
-    "name_es": "Fa sostenido menor con séptima mayor / Solb menor con séptima mayor",
+    "name_es": "Fa sostenido menor con séptima mayor / Sol bemol menor con séptima mayor",
     "notation": "F#m(maj7) / Gbm(maj7)",
-    "display_title": "F#m(maj7) / Gbm(maj7), Fa sostenido menor con séptima mayor / Solb menor con séptima mayor",
+    "display_title": "F#m(maj7) / Gbm(maj7), Fa sostenido menor con séptima mayor / Sol bemol menor con séptima mayor",
     "frets": [
       0,
       3,
@@ -2120,9 +2120,9 @@
   },
   {
     "id": "f_sharp_sus4",
-    "name_es": "Fa sostenido con cuarta suspendida / Solb con cuarta suspendida",
+    "name_es": "Fa sostenido con cuarta suspendida / Sol bemol con cuarta suspendida",
     "notation": "F#(sus4) / Gb(sus4)",
-    "display_title": "F#(sus4) / Gb(sus4), Fa sostenido con cuarta suspendida / Solb con cuarta suspendida",
+    "display_title": "F#(sus4) / Gb(sus4), Fa sostenido con cuarta suspendida / Sol bemol con cuarta suspendida",
     "frets": [
       2,
       4,
@@ -2133,9 +2133,9 @@
   },
   {
     "id": "f_sharp_7sus4",
-    "name_es": "Fa sostenido séptima con cuarta suspendida / Solb séptima con cuarta suspendida",
+    "name_es": "Fa sostenido séptima con cuarta suspendida / Sol bemol séptima con cuarta suspendida",
     "notation": "F#7(sus4) / Gb7(sus4)",
-    "display_title": "F#7(sus4) / Gb7(sus4), Fa sostenido séptima con cuarta suspendida / Solb séptima con cuarta suspendida",
+    "display_title": "F#7(sus4) / Gb7(sus4), Fa sostenido séptima con cuarta suspendida / Sol bemol séptima con cuarta suspendida",
     "frets": [
       2,
       2,
@@ -2146,9 +2146,9 @@
   },
   {
     "id": "f_sharp_7b5",
-    "name_es": "Fa sostenido séptima con quinta bemol o disminuida / Solb séptima con quinta bemol o disminuida",
+    "name_es": "Fa sostenido séptima con quinta bemol o disminuida / Sol bemol séptima con quinta bemol o disminuida",
     "notation": "F#7(b5) / Gb7(b5)",
-    "display_title": "F#7(b5) / Gb7(b5), Fa sostenido séptima con quinta bemol o disminuida / Solb séptima con quinta bemol o disminuida",
+    "display_title": "F#7(b5) / Gb7(b5), Fa sostenido séptima con quinta bemol o disminuida / Sol bemol séptima con quinta bemol o disminuida",
     "frets": [
       1,
       2,
@@ -2159,9 +2159,9 @@
   },
   {
     "id": "f_sharp_m7b5",
-    "name_es": "Fa sostenido menor séptima con quinta bemol o disminuida / Solb menor séptima con quinta bemol o disminuida",
+    "name_es": "Fa sostenido menor séptima con quinta bemol o disminuida / Sol bemol menor séptima con quinta bemol o disminuida",
     "notation": "F#m7(b5) / Gbm7(b5)",
-    "display_title": "F#m7(b5) / Gbm7(b5), Fa sostenido menor séptima con quinta bemol o disminuida / Solb menor séptima con quinta bemol o disminuida",
+    "display_title": "F#m7(b5) / Gbm7(b5), Fa sostenido menor séptima con quinta bemol o disminuida / Sol bemol menor séptima con quinta bemol o disminuida",
     "frets": [
       0,
       2,
@@ -2172,9 +2172,9 @@
   },
   {
     "id": "f_sharp_7sharp5",
-    "name_es": "Fa sostenido séptima con quinta aumentada / Solb séptima con quinta aumentada",
+    "name_es": "Fa sostenido séptima con quinta aumentada / Sol bemol séptima con quinta aumentada",
     "notation": "F#7(#5) / Gb7(#5)",
-    "display_title": "F#7(#5) / Gb7(#5), Fa sostenido séptima con quinta aumentada / Solb séptima con quinta aumentada",
+    "display_title": "F#7(#5) / Gb7(#5), Fa sostenido séptima con quinta aumentada / Sol bemol séptima con quinta aumentada",
     "frets": [
       1,
       2,
@@ -2185,9 +2185,9 @@
   },
   {
     "id": "f_sharp_add9",
-    "name_es": "Fa sostenido mayor con novena agregada / Solb mayor con novena agregada",
+    "name_es": "Fa sostenido mayor con novena agregada / Sol bemol mayor con novena agregada",
     "notation": "F#(add9) / Gb(add9)",
-    "display_title": "F#(add9) / Gb(add9), Fa sostenido mayor con novena agregada / Solb mayor con novena agregada",
+    "display_title": "F#(add9) / Gb(add9), Fa sostenido mayor con novena agregada / Sol bemol mayor con novena agregada",
     "frets": [
       1,
       4,
@@ -2198,9 +2198,9 @@
   },
   {
     "id": "f_sharp_m_add9",
-    "name_es": "Fa sostenido menor con novena agregada / Solb menor con novena agregada",
+    "name_es": "Fa sostenido menor con novena agregada / Sol bemol menor con novena agregada",
     "notation": "F#m(add9) / Gbm(add9)",
-    "display_title": "F#m(add9) / Gbm(add9), Fa sostenido menor con novena agregada / Solb menor con novena agregada",
+    "display_title": "F#m(add9) / Gbm(add9), Fa sostenido menor con novena agregada / Sol bemol menor con novena agregada",
     "frets": [
       0,
       4,
@@ -2211,9 +2211,9 @@
   },
   {
     "id": "f_sharp_sus2",
-    "name_es": "Fa sostenido con segunda suspendida / Solb con segunda suspendida",
+    "name_es": "Fa sostenido con segunda suspendida / Sol bemol con segunda suspendida",
     "notation": "F#(sus2) / Gb(sus2)",
-    "display_title": "F#(sus2) / Gb(sus2), Fa sostenido(sus2) / Solb(sus2)",
+    "display_title": "F#(sus2) / Gb(sus2), Fa sostenido(sus2) / Sol bemol(sus2)",
     "frets": [
       4,
       4,
@@ -2224,9 +2224,9 @@
   },
   {
     "id": "f_sharp_7sus2",
-    "name_es": "Fa sostenido séptima con segunda suspendida / Solb séptima con segunda suspendida",
+    "name_es": "Fa sostenido séptima con segunda suspendida / Sol bemol séptima con segunda suspendida",
     "notation": "F#7(sus2) / Gb7(sus2)",
-    "display_title": "F#7(sus2) / Gb7(sus2), Fa sostenido séptima con segunda suspendida / Solb séptima con segunda suspendida",
+    "display_title": "F#7(sus2) / Gb7(sus2), Fa sostenido séptima con segunda suspendida / Sol bemol séptima con segunda suspendida",
     "frets": [
       4,
       4,
@@ -2237,9 +2237,9 @@
   },
   {
     "id": "f_sharp_9",
-    "name_es": "Fa sostenido novena / Solb novena",
+    "name_es": "Fa sostenido novena / Sol bemol novena",
     "notation": "F#9 / Gb9",
-    "display_title": "F#9 / Gb9, Fa sostenido novena / Solb novena",
+    "display_title": "F#9 / Gb9, Fa sostenido novena / Sol bemol novena",
     "frets": [
       1,
       2,
@@ -2250,9 +2250,9 @@
   },
   {
     "id": "f_sharp_maj7_sus4",
-    "name_es": "Fa sostenido mayor con séptima mayor y cuarta suspendida / Solb mayor con séptima mayor y cuarta suspendida",
+    "name_es": "Fa sostenido mayor con séptima mayor y cuarta suspendida / Sol bemol mayor con séptima mayor y cuarta suspendida",
     "notation": "F#maj7(sus4) / Gbmaj7(sus4)",
-    "display_title": "F#maj7(sus4) / Gbmaj7(sus4), Fa sostenido mayor con séptima mayor y cuarta suspendida / Solb mayor con séptima mayor y cuarta suspendida",
+    "display_title": "F#maj7(sus4) / Gbmaj7(sus4), Fa sostenido mayor con séptima mayor y cuarta suspendida / Sol bemol mayor con séptima mayor y cuarta suspendida",
     "frets": [
       2,
       3,
@@ -2263,9 +2263,9 @@
   },
   {
     "id": "f_sharp_7b9",
-    "name_es": "Fa sostenido séptima novena bemol / Solb séptima novena bemol",
+    "name_es": "Fa sostenido séptima novena bemol / Sol bemol séptima novena bemol",
     "notation": "F#7(b9) / Gb7(b9)",
-    "display_title": "F#7(b9) / Gb7(b9), Fa sostenido séptima novena bemol / Solb séptima novena bemol",
+    "display_title": "F#7(b9) / Gb7(b9), Fa sostenido séptima novena bemol / Sol bemol séptima novena bemol",
     "frets": [
       1,
       2,
@@ -2276,9 +2276,9 @@
   },
   {
     "id": "f_sharp_maj7_sharp5",
-    "name_es": "Fa sostenido mayor con séptima mayor y quinta aumentada / Solb mayor con séptima mayor y quinta aumentada",
+    "name_es": "Fa sostenido mayor con séptima mayor y quinta aumentada / Sol bemol mayor con séptima mayor y quinta aumentada",
     "notation": "F#maj7(#5) / Gbmaj7(#5)",
-    "display_title": "F#maj7(#5) / Gbmaj7(#5), Fa sostenido mayor con séptima mayor y quinta aumentada / Solb mayor con séptima mayor y quinta aumentada",
+    "display_title": "F#maj7(#5) / Gbmaj7(#5), Fa sostenido mayor con séptima mayor y quinta aumentada / Sol bemol mayor con séptima mayor y quinta aumentada",
     "frets": [
       1,
       3,
@@ -2289,9 +2289,9 @@
   },
   {
     "id": "f_sharp_maj7_add9",
-    "name_es": "Fa sostenido mayor con séptima mayor y novena agregada / Solb mayor con séptima mayor y novena agregada",
+    "name_es": "Fa sostenido mayor con séptima mayor y novena agregada / Sol bemol mayor con séptima mayor y novena agregada",
     "notation": "F#maj7(add9) / Gbmaj7(add9)",
-    "display_title": "F#maj7(add9) / Gbmaj7(add9), Fa sostenido mayor con séptima mayor y novena agregada / Solb mayor con séptima mayor y novena agregada",
+    "display_title": "F#maj7(add9) / Gbmaj7(add9), Fa sostenido mayor con séptima mayor y novena agregada / Sol bemol mayor con séptima mayor y novena agregada",
     "frets": [
       1,
       3,
@@ -2302,9 +2302,9 @@
   },
   {
     "id": "f_sharp_m7_add9",
-    "name_es": "Fa sostenido menor séptima con novena agregada / Solb menor séptima con novena agregada",
+    "name_es": "Fa sostenido menor séptima con novena agregada / Sol bemol menor séptima con novena agregada",
     "notation": "F#m7(add9) / Gbm7(add9)",
-    "display_title": "F#m7(add9) / Gbm7(add9), Fa sostenido menor séptima con novena agregada / Solb menor séptima con novena agregada",
+    "display_title": "F#m7(add9) / Gbm7(add9), Fa sostenido menor séptima con novena agregada / Sol bemol menor séptima con novena agregada",
     "frets": [
       0,
       2,
@@ -2640,9 +2640,9 @@
   },
   {
     "id": "g_sharp_major",
-    "name_es": "Sol sostenido mayor / Lab mayor",
+    "name_es": "Sol sostenido mayor / La bemol mayor",
     "notation": "G# / Ab",
-    "display_title": "G# / Ab, Sol sostenido mayor / Lab mayor",
+    "display_title": "G# / Ab, Sol sostenido mayor / La bemol mayor",
     "frets": [
       3,
       1,
@@ -2653,9 +2653,9 @@
   },
   {
     "id": "g_sharp_minor",
-    "name_es": "Sol sostenido menor / Lab menor",
+    "name_es": "Sol sostenido menor / La bemol menor",
     "notation": "G#m / Abm",
-    "display_title": "G#m / Abm, Sol sostenido menor / Lab menor",
+    "display_title": "G#m / Abm, Sol sostenido menor / La bemol menor",
     "frets": [
       2,
       1,
@@ -2666,9 +2666,9 @@
   },
   {
     "id": "g_sharp_aug",
-    "name_es": "Sol sostenido aumentado / Lab aumentado",
+    "name_es": "Sol sostenido aumentado / La bemol aumentado",
     "notation": "G#+ / Ab+",
-    "display_title": "G#+ / Ab+, Sol sostenido aumentado / Lab aumentado",
+    "display_title": "G#+ / Ab+, Sol sostenido aumentado / La bemol aumentado",
     "frets": [
       3,
       2,
@@ -2679,9 +2679,9 @@
   },
   {
     "id": "g_sharp_dim",
-    "name_es": "Sol sostenido disminuido / Lab disminuido",
+    "name_es": "Sol sostenido disminuido / La bemol disminuido",
     "notation": "G#º / Abº",
-    "display_title": "G#º / Abº, Sol sostenido disminuido / Lab disminuido",
+    "display_title": "G#º / Abº, Sol sostenido disminuido / La bemol disminuido",
     "frets": [
       2,
       3,
@@ -2692,9 +2692,9 @@
   },
   {
     "id": "g_sharp_dom7",
-    "name_es": "Sol sostenido séptima dominante / Lab séptima dominante",
+    "name_es": "Sol sostenido séptima dominante / La bemol séptima dominante",
     "notation": "G#7 / Ab7",
-    "display_title": "G#7 / Ab7, Sol sostenido séptima dominante / Lab séptima dominante",
+    "display_title": "G#7 / Ab7, Sol sostenido séptima dominante / La bemol séptima dominante",
     "frets": [
       3,
       4,
@@ -2705,9 +2705,9 @@
   },
   {
     "id": "g_sharp_m7",
-    "name_es": "Sol sostenido menor séptima / Lab menor séptima",
+    "name_es": "Sol sostenido menor séptima / La bemol menor séptima",
     "notation": "G#m7 / Abm7",
-    "display_title": "G#m7 / Abm7, Sol sostenido menor séptima / Lab menor séptima",
+    "display_title": "G#m7 / Abm7, Sol sostenido menor séptima / La bemol menor séptima",
     "frets": [
       2,
       4,
@@ -2718,9 +2718,9 @@
   },
   {
     "id": "g_sharp_6",
-    "name_es": "Sol sostenido sexta / Lab sexta",
+    "name_es": "Sol sostenido sexta / La bemol sexta",
     "notation": "G#6 / Ab6",
-    "display_title": "G#6 / Ab6, Sol sostenido sexta / Lab sexta",
+    "display_title": "G#6 / Ab6, Sol sostenido sexta / La bemol sexta",
     "frets": [
       3,
       3,
@@ -2731,9 +2731,9 @@
   },
   {
     "id": "g_sharp_m6",
-    "name_es": "Sol sostenido menor sexta / Lab menor sexta",
+    "name_es": "Sol sostenido menor sexta / La bemol menor sexta",
     "notation": "G#m6 / Abm6",
-    "display_title": "G#m6 / Abm6, Sol sostenido menor sexta / Lab menor sexta",
+    "display_title": "G#m6 / Abm6, Sol sostenido menor sexta / La bemol menor sexta",
     "frets": [
       2,
       3,
@@ -2744,9 +2744,9 @@
   },
   {
     "id": "g_sharp_maj7",
-    "name_es": "Sol sostenido mayor con séptima mayor / Lab mayor con séptima mayor",
+    "name_es": "Sol sostenido mayor con séptima mayor / La bemol mayor con séptima mayor",
     "notation": "G#maj7 / Abmaj7",
-    "display_title": "G#maj7 / Abmaj7, Sol sostenido mayor con séptima mayor / Lab mayor con séptima mayor",
+    "display_title": "G#maj7 / Abmaj7, Sol sostenido mayor con séptima mayor / La bemol mayor con séptima mayor",
     "frets": [
       3,
       5,
@@ -2757,9 +2757,9 @@
   },
   {
     "id": "g_sharp_m_maj7",
-    "name_es": "Sol sostenido menor con séptima mayor / Lab menor con séptima mayor",
+    "name_es": "Sol sostenido menor con séptima mayor / La bemol menor con séptima mayor",
     "notation": "G#m(maj7) / Abm(maj7)",
-    "display_title": "G#m(maj7) / Abm(maj7), Sol sostenido menor con séptima mayor / Lab menor con séptima mayor",
+    "display_title": "G#m(maj7) / Abm(maj7), Sol sostenido menor con séptima mayor / La bemol menor con séptima mayor",
     "frets": [
       2,
       1,
@@ -2770,9 +2770,9 @@
   },
   {
     "id": "g_sharp_sus4",
-    "name_es": "Sol sostenido con cuarta suspendida / Lab con cuarta suspendida",
+    "name_es": "Sol sostenido con cuarta suspendida / La bemol con cuarta suspendida",
     "notation": "G#(sus4) / Ab(sus4)",
-    "display_title": "G#(sus4) / Ab(sus4), Sol sostenido con cuarta suspendida / Lab con cuarta suspendida",
+    "display_title": "G#(sus4) / Ab(sus4), Sol sostenido con cuarta suspendida / La bemol con cuarta suspendida",
     "frets": [
       4,
       1,
@@ -2783,9 +2783,9 @@
   },
   {
     "id": "g_sharp_7sus4",
-    "name_es": "Sol sostenido séptima con cuarta suspendida / Lab séptima con cuarta suspendida",
+    "name_es": "Sol sostenido séptima con cuarta suspendida / La bemol séptima con cuarta suspendida",
     "notation": "G#7(sus4) / Ab7(sus4)",
-    "display_title": "G#7(sus4) / Ab7(sus4), Sol sostenido séptima con cuarta suspendida / Lab séptima con cuarta suspendida",
+    "display_title": "G#7(sus4) / Ab7(sus4), Sol sostenido séptima con cuarta suspendida / La bemol séptima con cuarta suspendida",
     "frets": [
       4,
       4,
@@ -2796,9 +2796,9 @@
   },
   {
     "id": "g_sharp_7b5",
-    "name_es": "Sol sostenido séptima con quinta bemol o disminuida / Lab séptima con quinta bemol o disminuida",
+    "name_es": "Sol sostenido séptima con quinta bemol o disminuida / La bemol séptima con quinta bemol o disminuida",
     "notation": "G#7(b5) / Ab7(b5)",
-    "display_title": "G#7(b5) / Ab7(b5), Sol sostenido séptima con quinta bemol o disminuida / Lab séptima con quinta bemol o disminuida",
+    "display_title": "G#7(b5) / Ab7(b5), Sol sostenido séptima con quinta bemol o disminuida / La bemol séptima con quinta bemol o disminuida",
     "frets": [
       3,
       4,
@@ -2809,9 +2809,9 @@
   },
   {
     "id": "g_sharp_m7b5",
-    "name_es": "Sol sostenido menor séptima con quinta bemol o disminuida / Lab menor séptima con quinta bemol o disminuida",
+    "name_es": "Sol sostenido menor séptima con quinta bemol o disminuida / La bemol menor séptima con quinta bemol o disminuida",
     "notation": "G#m7(b5) / Abm7(b5)",
-    "display_title": "G#m7(b5) / Abm7(b5), Sol sostenido menor séptima con quinta bemol o disminuida / Lab menor séptima con quinta bemol o disminuida",
+    "display_title": "G#m7(b5) / Abm7(b5), Sol sostenido menor séptima con quinta bemol o disminuida / La bemol menor séptima con quinta bemol o disminuida",
     "frets": [
       2,
       4,
@@ -2822,9 +2822,9 @@
   },
   {
     "id": "g_sharp_7sharp5",
-    "name_es": "Sol sostenido séptima con quinta aumentada / Lab séptima con quinta aumentada",
+    "name_es": "Sol sostenido séptima con quinta aumentada / La bemol séptima con quinta aumentada",
     "notation": "G#7(#5) / Ab7(#5)",
-    "display_title": "G#7(#5) / Ab7(#5), Sol sostenido séptima con quinta aumentada / Lab séptima con quinta aumentada",
+    "display_title": "G#7(#5) / Ab7(#5), Sol sostenido séptima con quinta aumentada / La bemol séptima con quinta aumentada",
     "frets": [
       3,
       4,
@@ -2835,9 +2835,9 @@
   },
   {
     "id": "g_sharp_add9",
-    "name_es": "Sol sostenido mayor con novena agregada / Lab mayor con novena agregada",
+    "name_es": "Sol sostenido mayor con novena agregada / La bemol mayor con novena agregada",
     "notation": "G#(add9) / Ab(add9)",
-    "display_title": "G#(add9) / Ab(add9), Sol sostenido mayor con novena agregada / Lab mayor con novena agregada",
+    "display_title": "G#(add9) / Ab(add9), Sol sostenido mayor con novena agregada / La bemol mayor con novena agregada",
     "frets": [
       1,
       1,
@@ -2848,9 +2848,9 @@
   },
   {
     "id": "g_sharp_m_add9",
-    "name_es": "Sol sostenido menor con novena agregada / Lab menor con novena agregada",
+    "name_es": "Sol sostenido menor con novena agregada / La bemol menor con novena agregada",
     "notation": "G#m(add9) / Abm(add9)",
-    "display_title": "G#m(add9) / Abm(add9), Sol sostenido menor con novena agregada / Lab menor con novena agregada",
+    "display_title": "G#m(add9) / Abm(add9), Sol sostenido menor con novena agregada / La bemol menor con novena agregada",
     "frets": [
       1,
       1,
@@ -2861,9 +2861,9 @@
   },
   {
     "id": "g_sharp_sus2",
-    "name_es": "Sol sostenido con segunda suspendida / Lab con segunda suspendida",
+    "name_es": "Sol sostenido con segunda suspendida / La bemol con segunda suspendida",
     "notation": "G#(sus2) / Ab(sus2)",
-    "display_title": "G#(sus2) / Ab(sus2), Sol sostenido con segunda suspendida / Lab con segunda suspendida",
+    "display_title": "G#(sus2) / Ab(sus2), Sol sostenido con segunda suspendida / La bemol con segunda suspendida",
     "frets": [
       1,
       1,
@@ -2874,9 +2874,9 @@
   },
   {
     "id": "g_sharp_7sus2",
-    "name_es": "Sol sostenido séptima con segunda suspendida / Lab séptima con segunda suspendida",
+    "name_es": "Sol sostenido séptima con segunda suspendida / La bemol séptima con segunda suspendida",
     "notation": "G#7(sus2) / Ab7(sus2)",
-    "display_title": "G#7(sus2) / Ab7(sus2), Sol sostenido séptima con segunda suspendida / Lab séptima con segunda suspendida",
+    "display_title": "G#7(sus2) / Ab7(sus2), Sol sostenido séptima con segunda suspendida / La bemol séptima con segunda suspendida",
     "frets": [
       1,
       4,
@@ -2887,9 +2887,9 @@
   },
   {
     "id": "g_sharp_9",
-    "name_es": "Sol sostenido novena / Lab novena",
+    "name_es": "Sol sostenido novena / La bemol novena",
     "notation": "G#9 / Ab9",
-    "display_title": "G#9 / Ab9, Sol sostenido novena / Lab novena",
+    "display_title": "G#9 / Ab9, Sol sostenido novena / La bemol novena",
     "frets": [
       1,
       1,
@@ -2900,9 +2900,9 @@
   },
   {
     "id": "g_sharp_maj7_sus4",
-    "name_es": "Sol sostenido mayor con séptima mayor y cuarta suspendida / Lab mayor con séptima mayor y cuarta suspendida",
+    "name_es": "Sol sostenido mayor con séptima mayor y cuarta suspendida / La bemol mayor con séptima mayor y cuarta suspendida",
     "notation": "G#maj7(sus4) / Abmaj7(sus4)",
-    "display_title": "G#maj7(sus4) / Abmaj7(sus4), Sol sostenido mayor con séptima mayor y cuarta suspendida / Lab mayor con séptima mayor y cuarta suspendida",
+    "display_title": "G#maj7(sus4) / Abmaj7(sus4), Sol sostenido mayor con séptima mayor y cuarta suspendida / La bemol mayor con séptima mayor y cuarta suspendida",
     "frets": [
       4,
       5,
@@ -2913,9 +2913,9 @@
   },
   {
     "id": "g_sharp_7b9",
-    "name_es": "Sol sostenido séptima novena bemol / Lab séptima novena bemol",
+    "name_es": "Sol sostenido séptima novena bemol / La bemol séptima novena bemol",
     "notation": "G#7(b9) / Ab7(b9)",
-    "display_title": "G#7(b9) / Ab7(b9), Sol sostenido séptima novena bemol / Lab séptima novena bemol",
+    "display_title": "G#7(b9) / Ab7(b9), Sol sostenido séptima novena bemol / La bemol séptima novena bemol",
     "frets": [
       0,
       1,
@@ -2926,9 +2926,9 @@
   },
   {
     "id": "g_sharp_maj7_sharp5",
-    "name_es": "Sol sostenido mayor con séptima mayor y quinta aumentada / Lab mayor con séptima mayor y quinta aumentada",
+    "name_es": "Sol sostenido mayor con séptima mayor y quinta aumentada / La bemol mayor con séptima mayor y quinta aumentada",
     "notation": "G#maj7(#5) / Abmaj7(#5)",
-    "display_title": "G#maj7(#5) / Abmaj7(#5), Sol sostenido mayor con séptima mayor y quinta aumentada / Lab mayor con séptima mayor y quinta aumentada",
+    "display_title": "G#maj7(#5) / Abmaj7(#5), Sol sostenido mayor con séptima mayor y quinta aumentada / La bemol mayor con séptima mayor y quinta aumentada",
     "frets": [
       3,
       5,
@@ -2939,9 +2939,9 @@
   },
   {
     "id": "g_sharp_maj7_add9",
-    "name_es": "Sol sostenido mayor con séptima mayor y novena agregada / Lab mayor con séptima mayor y novena agregada",
+    "name_es": "Sol sostenido mayor con séptima mayor y novena agregada / La bemol mayor con séptima mayor y novena agregada",
     "notation": "G#maj7(add9) / Abmaj7(add9)",
-    "display_title": "G#maj7(add9) / Abmaj7(add9), Sol sostenido mayor con séptima mayor y novena agregada / Lab mayor con séptima mayor y novena agregada",
+    "display_title": "G#maj7(add9) / Abmaj7(add9), Sol sostenido mayor con séptima mayor y novena agregada / La bemol mayor con séptima mayor y novena agregada",
     "frets": [
       1,
       1,
@@ -2952,9 +2952,9 @@
   },
   {
     "id": "g_sharp_m7_add9",
-    "name_es": "Sol sostenido menor séptima con novena agregada / Lab menor séptima con novena agregada",
+    "name_es": "Sol sostenido menor séptima con novena agregada / La bemol menor séptima con novena agregada",
     "notation": "G#m7(add9) / Abm7(add9)",
-    "display_title": "G#m7(add9) / Abm7(add9), Sol sostenido menor séptima con novena agregada / Lab menor séptima con novena agregada",
+    "display_title": "G#m7(add9) / Abm7(add9), Sol sostenido menor séptima con novena agregada / La bemol menor séptima con novena agregada",
     "frets": [
       1,
       1,
@@ -3290,9 +3290,9 @@
   },
   {
     "id": "a_sharp_major",
-    "name_es": "La sostenido mayor / Sib mayor",
+    "name_es": "La sostenido mayor / Si bemol mayor",
     "notation": "A# / Bb",
-    "display_title": "A# / Bb, La sostenido mayor / Sib mayor",
+    "display_title": "A# / Bb, La sostenido mayor / Si bemol mayor",
     "frets": [
       1,
       3,
@@ -3303,9 +3303,9 @@
   },
   {
     "id": "a_sharp_minor",
-    "name_es": "La sostenido menor / Sib menor",
+    "name_es": "La sostenido menor / Si bemol menor",
     "notation": "A#m / Bbm",
-    "display_title": "A#m / Bbm, La sostenido menor / Sib menor",
+    "display_title": "A#m / Bbm, La sostenido menor / Si bemol menor",
     "frets": [
       1,
       3,
@@ -3316,9 +3316,9 @@
   },
   {
     "id": "a_sharp_aug",
-    "name_es": "La sostenido aumetado / Sib aumentado",
+    "name_es": "La sostenido aumetado / Si bemol aumentado",
     "notation": "A#+ / Bb+",
-    "display_title": "A#+ / Bb+, La sostenido aumentado / Sib aumentado",
+    "display_title": "A#+ / Bb+, La sostenido aumentado / Si bemol aumentado",
     "frets": [
       1,
       0,
@@ -3329,9 +3329,9 @@
   },
   {
     "id": "a_sharp_dim",
-    "name_es": "La sostenido disminuido / Sib disminuido",
+    "name_es": "La sostenido disminuido / Si bemol disminuido",
     "notation": "A#º / Bbº",
-    "display_title": "A#º / Bbº, La sostenido disminuido / Sib disminuido",
+    "display_title": "A#º / Bbº, La sostenido disminuido / Si bemol disminuido",
     "frets": [
       1,
       2,
@@ -3342,9 +3342,9 @@
   },
   {
     "id": "a_sharp_dom7",
-    "name_es": "La sostenido séptima dominante / Sib séptima dominante",
+    "name_es": "La sostenido séptima dominante / Si bemol séptima dominante",
     "notation": "A#7 / Bb7",
-    "display_title": "A#7 / Bb7, La sostenido séptima dominante / Sib séptima dominante",
+    "display_title": "A#7 / Bb7, La sostenido séptima dominante / Si bemol séptima dominante",
     "frets": [
       1,
       3,
@@ -3355,9 +3355,9 @@
   },
   {
     "id": "a_sharp_m7",
-    "name_es": "La sostenido menor séptima / Sib menor séptima",
+    "name_es": "La sostenido menor séptima / Si bemol menor séptima",
     "notation": "A#m7 / Bbm7",
-    "display_title": "A#m7 / Bbm7, La sostenido menor séptima / Sib menor séptima",
+    "display_title": "A#m7 / Bbm7, La sostenido menor séptima / Si bemol menor séptima",
     "frets": [
       1,
       3,
@@ -3368,9 +3368,9 @@
   },
   {
     "id": "a_sharp_6",
-    "name_es": "La sostenido sexta / Sib sexta",
+    "name_es": "La sostenido sexta / Si bemol sexta",
     "notation": "A#6 / Bb6",
-    "display_title": "A#6 / Bb6, La sostenido sexta / Sib sexta",
+    "display_title": "A#6 / Bb6, La sostenido sexta / Si bemol sexta",
     "frets": [
       1,
       3,
@@ -3381,9 +3381,9 @@
   },
   {
     "id": "a_sharp_m6",
-    "name_es": "La sostenido menor sexta / Sib menor sexta",
+    "name_es": "La sostenido menor sexta / Si bemol menor sexta",
     "notation": "A#m6 / Bbm6",
-    "display_title": "A#m6 / Bbm6, La sostenido menor sexta / Sib menor sexta",
+    "display_title": "A#m6 / Bbm6, La sostenido menor sexta / Si bemol menor sexta",
     "frets": [
       1,
       3,
@@ -3394,9 +3394,9 @@
   },
   {
     "id": "a_sharp_maj7",
-    "name_es": "La sostenido mayor con séptima mayor / Sib mayor con séptima mayor",
+    "name_es": "La sostenido mayor con séptima mayor / Si bemol mayor con séptima mayor",
     "notation": "A#maj7 / Bbmaj7",
-    "display_title": "A#maj7 / Bbmaj7, La sostenido mayor con séptima mayor / Sib mayor con séptima mayor",
+    "display_title": "A#maj7 / Bbmaj7, La sostenido mayor con séptima mayor / Si bemol mayor con séptima mayor",
     "frets": [
       1,
       3,
@@ -3407,9 +3407,9 @@
   },
   {
     "id": "a_sharp_m_maj7",
-    "name_es": "La sostenido menor con séptima mayor / Sib menor con séptima mayor",
+    "name_es": "La sostenido menor con séptima mayor / Si bemol menor con séptima mayor",
     "notation": "A#m(maj7) / Bbm(maj7)",
-    "display_title": "A#m(maj7) / Bbm(maj7), La sostenido menor con séptima mayor / Sib menor con séptima mayor",
+    "display_title": "A#m(maj7) / Bbm(maj7), La sostenido menor con séptima mayor / Si bemol menor con séptima mayor",
     "frets": [
       1,
       3,
@@ -3420,9 +3420,9 @@
   },
   {
     "id": "a_sharp_sus4",
-    "name_es": "La sostenido con cuarta suspendida / Sib con cuarta suspendida",
+    "name_es": "La sostenido con cuarta suspendida / Si bemol con cuarta suspendida",
     "notation": "A#(sus4) / Bb(sus4)",
-    "display_title": "A#(sus4) / Bb(sus4), La sostenido con cuarta suspendida / Sib con cuarta suspendida",
+    "display_title": "A#(sus4) / Bb(sus4), La sostenido con cuarta suspendida / Si bemol con cuarta suspendida",
     "frets": [
       1,
       3,
@@ -3433,9 +3433,9 @@
   },
   {
     "id": "a_sharp_7sus4",
-    "name_es": "La sostenido séptima con cuarta suspendida / Sib séptima con cuarta suspendida",
+    "name_es": "La sostenido séptima con cuarta suspendida / Si bemol séptima con cuarta suspendida",
     "notation": "A#7(sus4) / Bb7(sus4)",
-    "display_title": "A#7(sus4) / Bb7(sus4), La sostenido séptima con cuarta suspendida / Sib séptima con cuarta suspendida",
+    "display_title": "A#7(sus4) / Bb7(sus4), La sostenido séptima con cuarta suspendida / Si bemol séptima con cuarta suspendida",
     "frets": [
       1,
       3,
@@ -3446,9 +3446,9 @@
   },
   {
     "id": "a_sharp_7b5",
-    "name_es": "La sostenido séptima con quinta bemol o disminuida / Sib séptima con quinta bemol o disminuida",
+    "name_es": "La sostenido séptima con quinta bemol o disminuida / Si bemol séptima con quinta bemol o disminuida",
     "notation": "A#7(b5) / Bb7(b5)",
-    "display_title": "A#7(b5) / Bb7(b5), La sostenido séptima con quinta bemol o disminuida / Sib séptima con quinta bemol o disminuida",
+    "display_title": "A#7(b5) / Bb7(b5), La sostenido séptima con quinta bemol o disminuida / Si bemol séptima con quinta bemol o disminuida",
     "frets": [
       1,
       2,
@@ -3459,9 +3459,9 @@
   },
   {
     "id": "a_sharp_m7b5",
-    "name_es": "La sostenido menor séptima con quinta bemol o disminuida / Sib menor séptima con quinta bemol o disminuida",
+    "name_es": "La sostenido menor séptima con quinta bemol o disminuida / Si bemol menor séptima con quinta bemol o disminuida",
     "notation": "A#m7(b5) / Bbm7(b5)",
-    "display_title": "A#m7(b5) / Bbm7(b5), La sostenido menor séptima con quinta bemol o disminuida / Sib menor séptima con quinta bemol o disminuida",
+    "display_title": "A#m7(b5) / Bbm7(b5), La sostenido menor séptima con quinta bemol o disminuida / Si bemol menor séptima con quinta bemol o disminuida",
     "frets": [
       1,
       2,
@@ -3472,9 +3472,9 @@
   },
   {
     "id": "a_sharp_7sharp5",
-    "name_es": "La sostenido séptima con quinta aumentada / Sib séptima con quinta aumentada",
+    "name_es": "La sostenido séptima con quinta aumentada / Si bemol séptima con quinta aumentada",
     "notation": "A#7(#5) / Bb7(#5)",
-    "display_title": "A#7(#5) / Bb7(#5), La sostenido séptima con quinta aumentada / Sib séptima con quinta aumentada",
+    "display_title": "A#7(#5) / Bb7(#5), La sostenido séptima con quinta aumentada / Si bemol séptima con quinta aumentada",
     "frets": [
       1,
       4,
@@ -3485,9 +3485,9 @@
   },
   {
     "id": "a_sharp_add9",
-    "name_es": "La sostenido mayor con novena agregada / Sib mayor con novena agregada",
+    "name_es": "La sostenido mayor con novena agregada / Si bemol mayor con novena agregada",
     "notation": "A#(add9) / Bb(add9)",
-    "display_title": "A#(add9) / Bb(add9), La sostenido mayor con novena agregada / Sib mayor con novena agregada",
+    "display_title": "A#(add9) / Bb(add9), La sostenido mayor con novena agregada / Si bemol mayor con novena agregada",
     "frets": [
       3,
       3,
@@ -3498,9 +3498,9 @@
   },
   {
     "id": "a_sharp_m_add9",
-    "name_es": "La sostenido menor con novena agregada/ Sib menor con novena agregada",
+    "name_es": "La sostenido menor con novena agregada/ Si bemol menor con novena agregada",
     "notation": "A#m(add9) / Bbm(add9)",
-    "display_title": "A#m(add9) / Bbm(add9), La sostenido menor con novena agregada / Sib menor con novena agregada",
+    "display_title": "A#m(add9) / Bbm(add9), La sostenido menor con novena agregada / Si bemol menor con novena agregada",
     "frets": [
       4,
       3,
@@ -3511,9 +3511,9 @@
   },
   {
     "id": "a_sharp_sus2",
-    "name_es": "La sostenido con segunda suspendida / Sib con segunda suspendida",
+    "name_es": "La sostenido con segunda suspendida / Si bemol con segunda suspendida",
     "notation": "A#(sus2) / Bb(sus2)",
-    "display_title": "A#(sus2) / Bb(sus2), La sostenido con segunda suspendida / Sib con segunda suspendida",
+    "display_title": "A#(sus2) / Bb(sus2), La sostenido con segunda suspendida / Si bemol con segunda suspendida",
     "frets": [
       1,
       3,
@@ -3524,9 +3524,9 @@
   },
   {
     "id": "a_sharp_7sus2",
-    "name_es": "La sostenido séptima con segunda suspendida / Sib séptima con segunda suspendida",
+    "name_es": "La sostenido séptima con segunda suspendida / Si bemol séptima con segunda suspendida",
     "notation": "A#7(sus2) / Bb7(sus2)",
-    "display_title": "A#7(sus2) / Bb7(sus2), La sostenido séptima con segunda suspendida / Sib séptima con segunda suspendida",
+    "display_title": "A#7(sus2) / Bb7(sus2), La sostenido séptima con segunda suspendida / Si bemol séptima con segunda suspendida",
     "frets": [
       1,
       3,
@@ -3537,9 +3537,9 @@
   },
   {
     "id": "a_sharp_9",
-    "name_es": "La sostenido novena / Sib novena",
+    "name_es": "La sostenido novena / Si bemol novena",
     "notation": "A#9 / Bb9",
-    "display_title": "A#9 / Bb9, La sostenido novena / Sib novena",
+    "display_title": "A#9 / Bb9, La sostenido novena / Si bemol novena",
     "frets": [
       3,
       3,
@@ -3550,9 +3550,9 @@
   },
   {
     "id": "a_sharp_maj7_sus4",
-    "name_es": "La sostenido mayor con séptima mayor y cuarta suspendida / Sib mayor con séptima mayor y cuarta suspendida",
+    "name_es": "La sostenido mayor con séptima mayor y cuarta suspendida / Si bemol mayor con séptima mayor y cuarta suspendida",
     "notation": "A#maj7(sus4) / Bbmaj7(sus4)",
-    "display_title": "A#maj7(sus4) / Bbmaj7(sus4), La sostenido mayor con séptima mayor y cuarta suspendida / Sib mayor con séptima mayor y cuarta suspendida",
+    "display_title": "A#maj7(sus4) / Bbmaj7(sus4), La sostenido mayor con séptima mayor y cuarta suspendida / Si bemol mayor con séptima mayor y cuarta suspendida",
     "frets": [
       1,
       3,
@@ -3563,9 +3563,9 @@
   },
   {
     "id": "a_sharp_7b9",
-    "name_es": "La sostenido séptima novena bemol / Sib séptima novena bemol",
+    "name_es": "La sostenido séptima novena bemol / Si bemol séptima novena bemol",
     "notation": "A#7(b9) / Bb7(b9)",
-    "display_title": "A#7(b9) / Bb7(b9), La sostenido séptima novena bemol / Sib séptima novena bemol",
+    "display_title": "A#7(b9) / Bb7(b9), La sostenido séptima novena bemol / Si bemol séptima novena bemol",
     "frets": [
       2,
       3,
@@ -3576,9 +3576,9 @@
   },
   {
     "id": "a_sharp_maj7_sharp5",
-    "name_es": "La sostenido mayor con séptima mayor y quinta aumentada / Sib mayor con séptima mayor y quinta aumentada",
+    "name_es": "La sostenido mayor con séptima mayor y quinta aumentada / Si bemol mayor con séptima mayor y quinta aumentada",
     "notation": "A#maj7(#5) / Bbmaj7(#5)",
-    "display_title": "A#maj7(#5) / Bbmaj7(#5), La sostenido mayor con séptima mayor y quinta aumentada / Sib mayor con séptima mayor y quinta aumentada",
+    "display_title": "A#maj7(#5) / Bbmaj7(#5), La sostenido mayor con séptima mayor y quinta aumentada / Si bemol mayor con séptima mayor y quinta aumentada",
     "frets": [
       1,
       4,
@@ -3589,9 +3589,9 @@
   },
   {
     "id": "a_sharp_maj7_add9",
-    "name_es": "La sostenido con séptima mayor y novena agregada / Sib mayor con séptima mayor y novena agregada",
+    "name_es": "La sostenido con séptima mayor y novena agregada / Si bemol mayor con séptima mayor y novena agregada",
     "notation": "A#maj7(add9) / Bbmaj7(add9)",
-    "display_title": "A#maj7(add9) / Bbmaj7(add9), La sostenido con séptima mayor y novena agregada / Sib mayor con séptima mayor y novena agregada",
+    "display_title": "A#maj7(add9) / Bbmaj7(add9), La sostenido con séptima mayor y novena agregada / Si bemol mayor con séptima mayor y novena agregada",
     "frets": [
       3,
       3,
@@ -3602,9 +3602,9 @@
   },
   {
     "id": "a_sharp_m7_add9",
-    "name_es": "La sostenido menor séptima con novena agregada / Sib menor séptima con novena agregada",
+    "name_es": "La sostenido menor séptima con novena agregada / Si bemol menor séptima con novena agregada",
     "notation": "A#m7(add9) / Bbm7(add9)",
-    "display_title": "A#m7(add9) / Bbm7(add9), La sostenido menor séptima con novena agregada / Sib menor séptima con novena agregada",
+    "display_title": "A#m7(add9) / Bbm7(add9), La sostenido menor séptima con novena agregada / Si bemol menor séptima con novena agregada",
     "frets": [
       3,
       3,

@@ -19,7 +19,7 @@ class AppStrings {
   ];
 
 
-  static const String selectKey = 'Seleccionar Tonalidad';
+  static const String selectKey = 'Seleccionar Tonalidad o Círculo Armónico';
   static const String selectDegree = 'Grados Armónicos';
   static const String chordDetails = 'Detalles del Acorde';
   static const String harmonicRoles = 'Funciones Armónicas en Tonalidades';
