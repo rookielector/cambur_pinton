@@ -6,12 +6,13 @@ import '../../domain/repositories/harmony_repository.dart';
 import '../providers/chord_catalog_provider.dart';
 import '../providers/chord_identifier_provider.dart';
 import '../providers/harmony_search_provider.dart';
+import '../providers/melodic_training_provider.dart';
+import 'melodic_training/tab_melodic_training_screen.dart';
 import 'tab_chord_identifier_screen.dart';
 import 'tab_chords_screen.dart';
 import 'tab_credits_screen.dart';
 import 'tab_harmony_search_screen.dart';
 import 'tab_tuner_screen.dart';
-
 
 class MainScaffoldScreen extends StatefulWidget {
   const MainScaffoldScreen({super.key});
@@ -25,6 +26,7 @@ class _MainScaffoldScreenState extends State<MainScaffoldScreen> {
   late final HarmonySearchProvider _harmonyProvider;
   late final ChordCatalogProvider _chordCatalogProvider;
   late final ChordIdentifierProvider _identifierProvider;
+  late final MelodicTrainingProvider _melodicProvider;
 
   bool _isLoading = true;
   int _currentTabIndex = 0;
@@ -36,6 +38,7 @@ class _MainScaffoldScreenState extends State<MainScaffoldScreen> {
     _harmonyProvider = HarmonySearchProvider(_repository);
     _chordCatalogProvider = ChordCatalogProvider(_repository);
     _identifierProvider = ChordIdentifierProvider(_repository);
+    _melodicProvider = MelodicTrainingProvider();
 
     _initData();
   }
@@ -47,6 +50,12 @@ class _MainScaffoldScreenState extends State<MainScaffoldScreen> {
     setState(() {
       _isLoading = false;
     });
+  }
+
+  @override
+  void dispose() {
+    _melodicProvider.dispose();
+    super.dispose();
   }
 
   @override
@@ -77,6 +86,7 @@ class _MainScaffoldScreenState extends State<MainScaffoldScreen> {
         _harmonyProvider,
         _chordCatalogProvider,
         _identifierProvider,
+        _melodicProvider,
       ]),
       builder: (context, _) {
         return Container(
@@ -189,6 +199,10 @@ class _MainScaffoldScreenState extends State<MainScaffoldScreen> {
                             label: Text(AppStrings.tabTuner),
                           ),
                           NavigationRailDestination(
+                            icon: Icon(Icons.school),
+                            label: Text(AppStrings.tabMelodicTraining),
+                          ),
+                          NavigationRailDestination(
                             icon: Icon(Icons.workspace_premium),
                             label: Text(AppStrings.tabCredits),
                           ),
@@ -209,26 +223,26 @@ class _MainScaffoldScreenState extends State<MainScaffoldScreen> {
                               provider: _identifierProvider,
                             ),
                             const TabTunerScreen(),
+                            TabMelodicTrainingScreen(provider: _melodicProvider),
                             const TabCreditsScreen(),
                           ],
                         ),
                       ),
                     ],
                   )
-                : (_currentTabIndex == 4
-                      ? const TabCreditsScreen()
-                      : IndexedStack(
-                          index: _currentTabIndex,
-                          children: [
-                            TabHarmonySearchScreen(provider: _harmonyProvider),
-                            TabChordsScreen(provider: _chordCatalogProvider),
-                            TabChordIdentifierScreen(
-                              provider: _identifierProvider,
-                            ),
-                            const TabTunerScreen(),
-                            const TabCreditsScreen(),
-                          ],
-                        )),
+                : IndexedStack(
+                    index: _currentTabIndex,
+                    children: [
+                      TabHarmonySearchScreen(provider: _harmonyProvider),
+                      TabChordsScreen(provider: _chordCatalogProvider),
+                      TabChordIdentifierScreen(
+                        provider: _identifierProvider,
+                      ),
+                      const TabTunerScreen(),
+                      TabMelodicTrainingScreen(provider: _melodicProvider),
+                      const TabCreditsScreen(),
+                    ],
+                  ),
             bottomNavigationBar: isWide
                 ? null
                 : BottomNavigationBar(
@@ -258,6 +272,10 @@ class _MainScaffoldScreenState extends State<MainScaffoldScreen> {
                       BottomNavigationBarItem(
                         icon: Icon(Icons.tune),
                         label: AppStrings.tabTuner,
+                      ),
+                      BottomNavigationBarItem(
+                        icon: Icon(Icons.school),
+                        label: AppStrings.tabMelodicTraining,
                       ),
                       BottomNavigationBarItem(
                         icon: Icon(Icons.workspace_premium),

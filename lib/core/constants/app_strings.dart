@@ -6,10 +6,12 @@ class AppStrings {
   static const String tabChords = 'Acordes';
   static const String tabChordIdentifier = 'Identificador';
   static const String tabTuner = 'Afinador';
+  static const String tabMelodicTraining = 'Entrenamiento';
   static const String tabCredits = 'Créditos';
 
   static const String tunerTitle = 'Afinador de Cuatro';
-  static const String tunerSubtitle = 'Afinación tradicional reentrante "Cambur Pintón" (La3 - Re4 - Fa#4 - Si3)';
+  static const String tunerSubtitle =
+      'Afinación tradicional reentrante "Cambur Pintón" (La3 - Re4 - Fa#4 - Si3)';
 
   static const List<String> stringNames = [
     '4ª (La - A3)',
@@ -18,8 +20,7 @@ class AppStrings {
     '1ª (Si - B3)',
   ];
 
-
-  static const String selectKey = 'Seleccionar Tonalidad o Círculo Armónico';
+  static const String selectKey = 'Seleccionar Escala o Tonalidad';
   static const String selectDegree = 'Grados Armónicos';
   static const String chordDetails = 'Detalles del Acorde';
   static const String harmonicRoles = 'Funciones Armónicas en Tonalidades';
@@ -45,7 +46,6 @@ class AppStrings {
   static const String specialThanksName = 'Alis Cruces';
   static const String specialThanksDesc =
       'Maestro Cuatrista y Autor de los PDFs de Tonalidades Mayores Aplicadas al Cuatro y Tonalidades Menores Aplicadas al Cuatro y Serie de Acordes Para el Cuatro Venezolano';
-
 
   static const List<String> romanDegrees = [
     'I',

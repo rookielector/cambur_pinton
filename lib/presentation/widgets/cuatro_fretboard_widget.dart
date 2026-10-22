@@ -7,6 +7,8 @@ class CuatroFretboardWidget extends StatelessWidget {
   final bool isInteractive;
   final Function(int stringIndex, int fret)? onFretTapped;
   final int maxFrets;
+  final Color? markerColor;
+  final String Function(int stringIndex, int fret)? customMarkerLabel;
 
   const CuatroFretboardWidget({
     super.key,
@@ -14,6 +16,8 @@ class CuatroFretboardWidget extends StatelessWidget {
     this.isInteractive = false,
     this.onFretTapped,
     this.maxFrets = 6,
+    this.markerColor,
+    this.customMarkerLabel,
   });
 
   @override
@@ -50,12 +54,17 @@ class CuatroFretboardWidget extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.spaceAround,
                   children: List.generate(4, (stringIndex) {
                     final names = ['4ª (La)', '3ª (Re)', '2ª (Fa#)', '1ª (Si)'];
-                    return Text(
-                      names[stringIndex],
-                      style: const TextStyle(
-                        color: AppColors.textPrimary,
-                        fontWeight: FontWeight.bold,
-                        fontSize: 12,
+                    return Expanded(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          names[stringIndex],
+                          style: const TextStyle(
+                            color: AppColors.textPrimary,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 12,
+                          ),
+                        ),
                       ),
                     );
                   }),
@@ -65,37 +74,8 @@ class CuatroFretboardWidget extends StatelessWidget {
           ),
           const SizedBox(height: 8),
 
-          // Nut (Cejuela de hueso)
-          Row(
-            children: [
-              const SizedBox(
-                width: 40,
-                child: Text(
-                  'Aire',
-                  style: TextStyle(
-                    color: AppColors.accentGold,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 11,
-                  ),
-                ),
-              ),
-              Expanded(
-                child: Container(
-                  height: 6,
-                  decoration: BoxDecoration(
-                    color: AppColors.accentGold,
-                    borderRadius: BorderRadius.circular(3),
-                    boxShadow: [
-                      BoxShadow(
-                        color: AppColors.accentGold.withValues(alpha: 0.5),
-                        blurRadius: 4,
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ],
-          ),
+          // Nut (Cejuela de hueso / Fret 0 - Aire)
+          _buildNutRow(context),
 
           const SizedBox(height: 4),
 
@@ -104,6 +84,31 @@ class CuatroFretboardWidget extends StatelessWidget {
             final fretNumber = fretIdx + 1;
             return _buildFretRow(context, fretNumber);
           }),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildNutRow(BuildContext context) {
+    // The nut row shows only the thick golden cejilla bar — no 'Aire' label,
+    // no open-string markers. Open strings are never highlighted.
+    return SizedBox(
+      height: 14,
+      child: Row(
+        children: [
+          const SizedBox(width: 40), // Fret label margin — empty for nut
+          Expanded(
+            child: Container(
+              decoration: const BoxDecoration(
+                border: Border(
+                  bottom: BorderSide(
+                    color: AppColors.accentGold,
+                    width: 6.0, // Thick nut / cejilla line
+                  ),
+                ),
+              ),
+            ),
+          ),
         ],
       ),
     );
@@ -160,7 +165,7 @@ class CuatroFretboardWidget extends StatelessWidget {
                   // 4 Vertical String Lines & Touch Areas
                   Row(
                     children: List.generate(4, (stringIndex) {
-                      final activeFret = frets.length > stringIndex ? frets[stringIndex] : 0;
+                      final activeFret = frets.length > stringIndex ? frets[stringIndex] : -1;
                       final isPressed = activeFret == fretNumber;
                       final stringThickness = [3.5, 2.8, 2.2, 1.8][stringIndex];
 
@@ -204,26 +209,36 @@ class CuatroFretboardWidget extends StatelessWidget {
   }
 
   Widget _buildBarreArchIfPresent(int fretNumber) {
-    int firstActiveStr = -1;
-    int lastActiveStr = -1;
-
-    for (int s = 0; s < frets.length && s < 4; s++) {
-      if (frets[s] == fretNumber) {
-        if (firstActiveStr == -1) firstActiveStr = s;
-        lastActiveStr = s;
-      }
+    if (frets.length < 4 || frets[3] == 0 || frets[3] < fretNumber) {
+      return const SizedBox.shrink();
     }
 
-    if (firstActiveStr != -1 && lastActiveStr > firstActiveStr) {
+    var firstBarreString = 3;
+    var matchingStrings = 0;
+
+    for (var stringIndex = 3; stringIndex >= 0; stringIndex--) {
+      if (frets[stringIndex] < fretNumber) break;
+      firstBarreString = stringIndex;
+      if (frets[stringIndex] == fretNumber) matchingStrings++;
+    }
+
+    if (matchingStrings >= 2) {
       return Positioned(
         top: 2,
-        left: (firstActiveStr * 60.0) + 18,
-        right: ((3 - lastActiveStr) * 60.0) + 18,
+        left: (firstBarreString * 60.0) + 18,
+        right: 18,
         child: Container(
-          height: 2,
+          key: ValueKey('barre-indicator-$fretNumber'),
+          height: 3,
           decoration: BoxDecoration(
-            color: AppColors.accentCyan.withValues(alpha: 0.22),
+            color: AppColors.accentCyan.withValues(alpha: 0.75),
             borderRadius: BorderRadius.circular(2),
+            boxShadow: [
+              BoxShadow(
+                color: AppColors.accentCyan.withValues(alpha: 0.55),
+                blurRadius: 5,
+              ),
+            ],
           ),
         ),
       );
@@ -233,18 +248,24 @@ class CuatroFretboardWidget extends StatelessWidget {
   }
 
   Widget _buildFingerMarker(int stringIndex, int fret) {
-    final noteName = CuatroTuner.getNoteNameEs(stringIndex, fret);
+    final noteName = customMarkerLabel != null
+        ? customMarkerLabel!(stringIndex, fret)
+        : CuatroTuner.getNoteNameEs(stringIndex, fret);
+
+    final bgGradient = markerColor != null
+        ? LinearGradient(colors: [markerColor!, markerColor!])
+        : AppColors.primaryGradient;
 
     return AnimatedContainer(
       duration: const Duration(milliseconds: 200),
-      width: 32,
-      height: 32,
+      width: 30,
+      height: 30,
       decoration: BoxDecoration(
-        gradient: AppColors.primaryGradient,
+        gradient: bgGradient,
         shape: BoxShape.circle,
         boxShadow: [
           BoxShadow(
-            color: AppColors.primaryAmber.withValues(alpha: 0.8),
+            color: (markerColor ?? AppColors.primaryAmber).withValues(alpha: 0.8),
             blurRadius: 8,
             spreadRadius: 1,
           ),
@@ -256,7 +277,7 @@ class CuatroFretboardWidget extends StatelessWidget {
           style: const TextStyle(
             color: Colors.white,
             fontWeight: FontWeight.bold,
-            fontSize: 11,
+            fontSize: 10,
           ),
         ),
       ),
