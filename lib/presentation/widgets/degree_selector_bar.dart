@@ -3,11 +3,13 @@ import '../../core/constants/app_colors.dart';
 import '../../core/constants/app_strings.dart';
 
 class DegreeSelectorBar extends StatelessWidget {
+  final List<String> degrees;
   final String selectedDegree;
   final ValueChanged<String> onDegreeSelected;
 
   const DegreeSelectorBar({
     super.key,
+    this.degrees = AppStrings.romanDegrees,
     required this.selectedDegree,
     required this.onDegreeSelected,
   });
@@ -33,10 +35,10 @@ class DegreeSelectorBar extends StatelessWidget {
           height: 44,
           child: ListView.separated(
             scrollDirection: Axis.horizontal,
-            itemCount: AppStrings.romanDegrees.length,
+            itemCount: degrees.length,
             separatorBuilder: (context, index) => const SizedBox(width: 8),
             itemBuilder: (context, index) {
-              final degree = AppStrings.romanDegrees[index];
+              final degree = degrees[index];
               final isSelected = degree == selectedDegree;
 
               return InkWell(

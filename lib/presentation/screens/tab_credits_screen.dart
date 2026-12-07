@@ -90,7 +90,7 @@ class TabCreditsScreen extends StatelessWidget {
               border: Border.all(color: AppColors.secondaryCopper.withValues(alpha: 0.6)),
             ),
             child: const Text(
-              'Versión 1.0.0 • Offline Edition',
+              'Versión ${AppStrings.appVersion} • Offline Edition',
               style: TextStyle(
                 color: AppColors.textSecondary,
                 fontSize: 11,

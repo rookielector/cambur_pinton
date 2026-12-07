@@ -1,5 +1,6 @@
 class AppStrings {
   static const String appName = 'Cambur Pintón';
+  static const String appVersion = '1.2.0';
   static const String appSubtitle = 'Tus acordes en la punta de tus dedos.';
 
   static const String tabHarmonySearch = 'Armonía';
@@ -20,7 +21,11 @@ class AppStrings {
     '1ª (Si - B3)',
   ];
 
+  static const String selectHarmonyMode = 'Modo de Armonía';
+  static const String harmonyModeScaleOrKey = 'Escala o Tonalidad';
+  static const String harmonyModeTonalProgression = 'Progresión Armónica Tonal';
   static const String selectKey = 'Seleccionar Escala o Tonalidad';
+  static const String selectTonalKey = 'Seleccionar Tonalidad';
   static const String selectDegree = 'Grados Armónicos';
   static const String chordDetails = 'Detalles del Acorde';
   static const String harmonicRoles = 'Funciones Armónicas en Tonalidades';
@@ -55,5 +60,12 @@ class AppStrings {
     'V',
     'VI',
     'VII',
+  ];
+
+  static const List<String> tonalProgressionDegrees = [
+    'I',
+    'V7',
+    'IV',
+    'V7/IV',
   ];
 }

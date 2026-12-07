@@ -101,14 +101,94 @@ class TabHarmonySearchScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 12),
-            // Header Dropdown: Key Selection
+            // Harmony Mode Selector
             GlassCard(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const Text(
-                    AppStrings.selectKey,
+                    AppStrings.selectHarmonyMode,
                     style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 12,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  DropdownButtonHideUnderline(
+                    child: DropdownButton<HarmonySelectionMode>(
+                      value: provider.selectionMode,
+                      isExpanded: true,
+                      dropdownColor: AppColors.backgroundCard,
+                      icon: const Icon(
+                        Icons.keyboard_arrow_down,
+                        color: AppColors.primaryAmber,
+                      ),
+                      items: const [
+                        DropdownMenuItem<HarmonySelectionMode>(
+                          value: HarmonySelectionMode.scaleOrKey,
+                          child: Row(
+                            children: [
+                              Icon(
+                                Icons.library_music,
+                                color: AppColors.primaryAmber,
+                                size: 18,
+                              ),
+                              SizedBox(width: 10),
+                              Text(
+                                AppStrings.harmonyModeScaleOrKey,
+                                style: TextStyle(
+                                  color: AppColors.textPrimary,
+                                  fontWeight: FontWeight.bold,
+                                  fontSize: 16,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        DropdownMenuItem<HarmonySelectionMode>(
+                          value: HarmonySelectionMode.tonalProgression,
+                          child: Row(
+                            children: [
+                              Icon(
+                                Icons.auto_graph,
+                                color: AppColors.accentCyan,
+                                size: 18,
+                              ),
+                              SizedBox(width: 10),
+                              Text(
+                                AppStrings.harmonyModeTonalProgression,
+                                style: TextStyle(
+                                  color: AppColors.textPrimary,
+                                  fontWeight: FontWeight.bold,
+                                  fontSize: 16,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                      onChanged: (newMode) {
+                        if (newMode != null) {
+                          provider.setSelectionMode(newMode);
+                        }
+                      },
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 12),
+            // Header Dropdown: Key Selection
+            GlassCard(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    provider.selectionMode == HarmonySelectionMode.scaleOrKey
+                        ? AppStrings.selectKey
+                        : AppStrings.selectTonalKey,
+                    style: const TextStyle(
                       color: AppColors.textSecondary,
                       fontSize: 12,
                       fontWeight: FontWeight.bold,
@@ -120,8 +200,11 @@ class TabHarmonySearchScreen extends StatelessWidget {
                       value: selectedKey,
                       isExpanded: true,
                       dropdownColor: AppColors.backgroundCard,
-                    icon: const Icon(Icons.keyboard_arrow_down, color: AppColors.primaryAmber),
-                      items: provider.allKeys.map((key) {
+                      icon: const Icon(
+                        Icons.keyboard_arrow_down,
+                        color: AppColors.primaryAmber,
+                      ),
+                      items: provider.availableKeys.map((key) {
                         return DropdownMenuItem<HarmonicKeyModel>(
                           value: key,
                           child: Row(
@@ -154,8 +237,9 @@ class TabHarmonySearchScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
 
-            // Degree Selector Bar (I to VII)
+            // Degree Selector Bar (I to VII or I, V7, IV, V7/IV)
             DegreeSelectorBar(
+              degrees: provider.availableDegrees,
               selectedDegree: provider.selectedDegree,
               onDegreeSelected: provider.selectDegree,
             ),

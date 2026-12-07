@@ -7,6 +7,7 @@ abstract class HarmonyRepository {
   List<HarmonicKeyModel> getKeys();
   List<HarmonicKeyModel> getMajorKeys();
   List<HarmonicKeyModel> getMinorKeys();
+  List<HarmonicKeyModel> getTonalProgressions();
   ChordModel? getChordById(String chordId);
   List<ChordModel> getChordsByFrets(List<int> frets);
   List<HarmonicRoleMatch> findHarmonicRolesForChord(String chordId);

@@ -8,6 +8,7 @@ class HarmonyRepositoryImpl implements HarmonyRepository {
   final Map<String, ChordModel> _chordsById = {};
   final Map<String, List<ChordModel>> _chordsByFrets = {};
   final List<HarmonicKeyModel> _keys = [];
+  final List<HarmonicKeyModel> _tonalProgressions = [];
   bool _isInitialized = false;
 
   @override
@@ -32,7 +33,11 @@ class HarmonyRepositoryImpl implements HarmonyRepository {
 
     for (final item in harmoniesJson) {
       final keyModel = HarmonicKeyModel.fromJson(item as Map<String, dynamic>);
-      _keys.add(keyModel);
+      if (keyModel.harmonyType == HarmonicKeyModel.typeTonalProgression) {
+        _tonalProgressions.add(keyModel);
+      } else {
+        _keys.add(keyModel);
+      }
     }
 
     _isInitialized = true;
@@ -51,6 +56,10 @@ class HarmonyRepositoryImpl implements HarmonyRepository {
   @override
   List<HarmonicKeyModel> getMinorKeys() =>
       _keys.where((k) => k.mode == 'minor').toList();
+
+  @override
+  List<HarmonicKeyModel> getTonalProgressions() =>
+      List.unmodifiable(_tonalProgressions);
 
   @override
   ChordModel? getChordById(String chordId) => _chordsById[chordId];

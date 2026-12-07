@@ -1,11 +1,11 @@
 {
-    "name": "cambur_pinton",
-    "short_name": "cambur_pinton",
+    "name": "Cambur Pintón",
+    "short_name": "Cambur Pintón",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#1B0E00",
     "theme_color": "#1B0E00",
-    "description": "A new Flutter project.",
+    "description": "Tus acordes en la punta de tus dedos.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
